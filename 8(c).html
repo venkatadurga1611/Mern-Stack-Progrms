@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>datee Object properties</title>
+    </head>
+    <body>
+        <h2>Date Object properties</h2>
+        <button onclick="showdate()">Run in showdate</button>
+        <script>
+               function showdate() {
+  let currentDate = new Date();
+  let fulldate = currentDate.toDateString();
+  let time = currentDate.toTimeString();
+  let year = currentDate.getFullYear();
+  let date = currentDate.getDate();
+  let hour = currentDate.getHours();
+  let min = currentDate.getMinutes();
+  let sec = currentDate.getSeconds();
+  let month = currentDate.getMonth();
+  let day = currentDate.getDay();
+  let milli = currentDate.getMilliseconds();
+ 
+
+  document.write("<b>Full Date : </b>" + fulldate + "<br>");
+  document.write("<b>Time : </b>" + time + "<br>");
+  document.write("<b>Year : </b>" + year + "<br>");
+  document.write("<b>Date : </b>" + date + "<br>");
+  document.write("<b>Hour : </b>" + hour + "<br>");
+  document.write("<b>Minutes : </b>" + min + "<br>");
+  document.write("<b>Seconds : </b>" + sec + "<br>");
+  document.write("<b>Month : </b>" + month + "<br>");
+  document.write("<b>Day : </b>" + day + "<br>");
+  document.write("<b>Milliseconds : </b>" + milli + "<br>");
+  document.write("<b>Timezone Offset : </b>" + timezoneoffset + "<br>");
+}
+
+
+
+
+        </script>
+    </body>
+</html>
+
+

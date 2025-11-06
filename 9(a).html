@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Fibonacci and factorial</title>
+    <script>
+      function fibonacci()
+      {
+       
+        let y = parseInt(prompt("Enter a number : "));
+         let fib = [0,1];
+        for(let j = 2;j <= y;j++)
+      {
+        fib[j] = fib[j - 1] + fib[j - 2];
+      }
+         document.write("Fibonacci is " + fib[y])
+      }
+    </script>
+  </head>
+  <body>
+    <button onclick="factorial()">Click on factorial</button>
+    <button onclick="fibonacci()">Click on fibonacci</button>
+    <script>
+      function factorial()
+      {
+        let fact = 1;
+        let n = parseInt(prompt("Enter a Number : "));
+        for(let i = 2;i <= n;i ++)
+      {
+        fact *= i;
+
+      }
+         document.write("Factorial of  " + n + " is " + fact);
+      }
+    </script>
+  </body>
+</html>
